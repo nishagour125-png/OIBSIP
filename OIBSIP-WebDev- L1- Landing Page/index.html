@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrewBean Coffee</title>
+    <style>
+        /* Basic Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Color Palette */
+        :root {
+            --primary: #4a2c2a;
+            --accent: #c87d55;
+            --bg-light: #faf6f2;
+            --bg-alt: #f0e6dc;
+            --text-dark: #2c1e1d;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: var(--primary);
+            color: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 32px;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .navbar nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .navbar nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: var(--bg-alt);
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: var(--primary);
+            margin-bottom: 16px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto 28px auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: var(--primary);
+        }
+
+        /* Hero Image */
+        .hero-img {
+            display: block;
+            width: 100%;
+            max-width: 720px;
+            height: 360px;
+            object-fit: cover;
+            object-position: center;
+            margin: 36px auto 0 auto;
+            border-radius: 8px;
+        }
+
+        /* Content Sections */
+        .section {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .section-alt {
+            background-color: var(--bg-alt);
+        }
+
+        .section h2 {
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 32px;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: var(--white);
+            padding: 28px;
+            border-radius: 8px;
+            width: 280px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card h3 {
+            font-size: 20px;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        /* About Section */
+        .about-text {
+            max-width: 680px;
+            margin: 0 auto;
+            font-size: 17px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 28px 20px;
+        }
+
+        .social-links {
+            margin-top: 12px;
+        }
+
+        .social-links a {
+            color: var(--bg-alt);
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        .social-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .navbar nav a {
+                margin: 0 10px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero-img {
+                height: 220px;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">BrewBean</div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Fresh Coffee, Delivered Daily</h1>
+        <p>Simple, small-batch roasted beans straight from local farms to your morning cup.</p>
+        <a href="#features" class="btn">Explore Blends</a>
+        <img src="https://www.creativefabrica.com/wp-content/uploads/2024/04/04/Free-Coffee-HD-image-Ai-Generated-Graphics-94843413-1.jpg"
+            alt="Fresh cup of BrewBean coffee" class="hero-img">
+    </section>
+
+    <!-- Content Section 1: Features -->
+    <section id="features" class="section">
+        <h2>Our Features</h2>
+        <div class="features-grid">
+            <div class="card">
+                <h3>100% Organic</h3>
+                <p>Grown without chemicals by trusted family farmers.</p>
+            </div>
+            <div class="card">
+                <h3>Freshly Roasted</h3>
+                <p>Roasted in small batches right before shipping.</p>
+            </div>
+            <div class="card">
+                <h3>Fast Delivery</h3>
+                <p>Delivered to your doorstep within 48 hours.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section 2: About -->
+    <section id="about" class="section section-alt">
+        <h2>About Us</h2>
+        <p class="about-text">
+            BrewBean started with one goal: making great coffee easy to enjoy at home.
+            We source directly from growers and keep our roasting process simple so every cup tastes rich and smooth.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <p>&copy; 2026 BrewBean Coffee. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Email: hello@brewbean.example</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
